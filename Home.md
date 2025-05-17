@@ -8,4 +8,5 @@ Supply chain management (SCM) varies significantly across industries due to diff
 - **Agriculture & Food**: Prioritizes freshness, storage conditions, and transportation logistics. Seasonal variations and perishability add complexity.
 - **Automotive**: Relies on just-in-time manufacturing, supplier relationships, and global sourcing of components. Managing disruptions in raw material supply is crucial.
 
-Each industry tailors its SCM strategies to optimize efficiency, reduce costs, and meet customer expectations. Want to explore a specific industry in more detail?
+Each industry tailors its SCM strategies to optimize efficiency, reduce costs, and meet customer expectations. Want to explore a specific industry in more detail? 
+links:(https://github.com/simysri/supply-chain-management.wiki.git)
