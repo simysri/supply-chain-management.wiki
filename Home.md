@@ -9,4 +9,4 @@ Supply chain management (SCM) varies significantly across industries due to diff
 - **Automotive**: Relies on just-in-time manufacturing, supplier relationships, and global sourcing of components. Managing disruptions in raw material supply is crucial.
 
 Each industry tailors its SCM strategies to optimize efficiency, reduce costs, and meet customer expectations. Want to explore a specific industry in more detail? 
-links:(https://github.com/simysri/supply-chain-management.wiki.git)
+
